@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- FUNDO -->
+  <main class="hero">
+
+    <!-- CARD CENTRAL -->
+    <section class="auth-card">
+
+      <!-- ABAS -->
+      <div class="tabs">
+        <button class="tab active" data-tab="entrar">ENTRAR</button>
+        <button class="tab" data-tab="cadastrar">CADASTRAR</button>
+      </div>
+
+      <!-- FORM ENTRAR -->
+      <form class="form active" id="form-entrar" autocomplete="off">
+        <div class="input-group">
+          <input type="text" id="usuario-entrar" required />
+          <label for="usuario-entrar">Usuário</label>
+          <span class="line-focus"></span>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="senha-entrar" required />
+          <label for="senha-entrar">Senha</label>
+          <span class="line-focus"></span>
+        </div>
+
+        <label class="check-wrap">
+          <input type="checkbox" />
+          <span class="custom-check"></span>
+          <span class="check-text">Manter conectado</span>
+        </label>
+
+        <button type="submit" class="login-btn">
+          <span>ENTRAR</span>
+        </button>
+
+        <a href="#" class="forgot">Esqueceu a senha?</a>
+      </form>
+
+      <!-- FORM CADASTRAR -->
+      <form class="form" id="form-cadastrar" autocomplete="off">
+        <div class="input-group">
+          <input type="text" id="usuario-cadastrar" required />
+          <label for="usuario-cadastrar">Usuário</label>
+          <span class="line-focus"></span>
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="email-cadastrar" required />
+          <label for="email-cadastrar">E-mail</label>
+          <span class="line-focus"></span>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="senha-cadastrar" required />
+          <label for="senha-cadastrar">Senha</label>
+          <span class="line-focus"></span>
+        </div>
+
+        <button type="submit" class="login-btn">
+          <span>CRIAR CONTA</span>
+        </button>
+
+        <a href="#" class="forgot">Já tem uma conta?</a>
+      </form>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
